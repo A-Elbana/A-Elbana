@@ -1,0 +1,27 @@
+# Every day: redraw the contributions and replace the pictures on the branch "life", which holds nothing else and keeps no history.
+name: Game of Life
+on:
+  schedule:
+    - cron: '17 3 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [life.mjs, .github/workflows/life.yml]
+permissions:
+  contents: write
+jobs:
+  draw:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: node life.mjs "$GITHUB_REPOSITORY_OWNER" "$RUNNER_TEMP/life"
+      - name: Replace the pictures
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cd "$RUNNER_TEMP/life"
+          git init --quiet --initial-branch=life
+          git add .
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit --quiet -m "Contributions playing the Game of Life"
+          git push --quiet --force "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" life

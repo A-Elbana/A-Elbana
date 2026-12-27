@@ -1,49 +1,16 @@
-<h1 align="center">
-    <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=35&center=true&vCenter=true&width=500&height=70&duration=4000&lines=Hi+There!+👋;+I'm+Abdelrahman+Elbana!;" />
-</h1>
+<a href="https://github.com/A-Elbana/GPU-Accelerated-GOL"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/A-Elbana/A-Elbana/life/life-dark.svg"><img src="https://raw.githubusercontent.com/A-Elbana/A-Elbana/life/life-light.svg" alt="A year of my GitHub contributions playing Conway's Game of Life" width="100%"></picture></a>
 
-<h3 align="center">Computer Engineering Student @ <a href="https://eng.cu.edu.eg/ar/">Cairo University Faculty Of Engineering</a></h3>
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/name-dark.svg"><img src="images/name-light.svg" alt="Abdelrahman Elbana" width="420"></picture>
 
-<br/>
+Computer Engineering Student at Cairo University
 
-<div align="center">
- 
- 🔭 I’m currently working on **an Autonomous System for @CUERT**
- 
- 🌱 I’m currently learning **Hardware Design, Reinforcement Learning, Edge AI**
+[Portfolio](https://portfolio-b7d68.web.app) · [CV](https://portfolio-b7d68.web.app/cv.pdf) · [LinkedIn](https://www.linkedin.com/in/abdelrahmanwisam/) · [Gmail](mailto:manelbana079@gmail.com)
 
- </div>
- 
-<div align="center"> 
-  <a href="mailto:manelbana079@gmail.com">
-    <img src="https://skillicons.dev/icons?i=gmail" />
-  </a>
-  <a href="https://www.linkedin.com/in/abdelrahmanwisam/" target="_blank">
-    <img src="https://skillicons.dev/icons?i=linkedin" />
-  </a><br/>
-  <a href="https://portfolio-b7d68.web.app/" target="_blank">
-     <img src="https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=todoist&logoColor=white" target="_blank" /> 
-  </a>
-</div>
+<p>
+<a href="https://github.com/A-Elbana/GPU-Accelerated-GOL"><picture><source media="(prefers-color-scheme: dark)" srcset="images/pulsar-dark.svg"><img src="images/pulsar-light.svg" alt="Game of Life on the GPU, in C++ and CUDA" width="49%"></picture></a>
+<a href="https://github.com/A-Elbana/systolic-array-accelerator"><picture><source media="(prefers-color-scheme: dark)" srcset="images/chip-dark.svg"><img src="images/chip-light.svg" alt="Systolic array accelerator, a chip in Verilog" width="49%"></picture></a>
+<a href="https://github.com/A-Elbana/Siemens_DT_IVSI_Capstone_Project"><picture><source media="(prefers-color-scheme: dark)" srcset="images/twin-dark.svg"><img src="images/twin-light.svg" alt="Digital Twin of a line-following robot, in Python with Siemens Innexis" width="49%"></picture></a>
+<a href="https://github.com/A-Elbana/SortingAlgos"><picture><source media="(prefers-color-scheme: dark)" srcset="images/sorting-dark.svg"><img src="images/sorting-light.svg" alt="Sorting algorithms animated in Python" width="49%"></picture></a>
+</p>
 
- <hr/>
- 
-<h2 align="center">⚒️ Languages-Frameworks-Tools ⚒️</h2>
-<br/>
-<div align="center">
-    <img src="https://skillicons.dev/icons?i=python,cpp,javascript,dart,mysql,tensorflow,pytorch" />
-    <img src="https://skillicons.dev/icons?i=react,github,figma,git,flutter,ubuntu,firebase,ros" />
-    <br>
-</div>
-
-<br/>
-<hr/>
-   
-  
-<br/>
-
-<div align="center">
-<a href='https://github.com/A-Elbana' target='_blank'>Abdelrahman Elbana</a>
-</div>
-
-<br/>
+C++ · CUDA · Python · Verilog · VHDL · ROS
